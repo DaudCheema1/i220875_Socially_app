@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:weightSum="10"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    tools:context=".MainActivity_page5">
+
+
+    <RelativeLayout
+        android:id="@+id/row2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/socially"
+        android:textColor="#93363B"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="160dp"
+        android:textSize="25sp" />
+
+        <ImageButton
+            android:id="@+id/camera_icon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@drawable/camera_3"
+            android:background="@drawable/circle_button"
+            android:layout_alignParentStart="true"
+
+            android:layout_centerVertical="true"
+            android:contentDescription="camera"
+            android:scaleType="centerInside"
+            />
+
+        <ImageButton
+            android:id="@+id/forward_icon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/circle_button"
+            android:contentDescription="forward button"
+            android:scaleType="centerInside"
+            android:src="@drawable/share_3" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/row3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/row2"
+        >
+        <ImageButton
+            android:id="@+id/Story1"
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:background="@drawable/circle_button"
+            android:elevation="22dp"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/girl"
+            android:layout_marginStart="5dp"
+            android:contentDescription="story"
+            android:clipToOutline="true"/>
+
+        <ImageButton
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:background="@drawable/circle_button"
+            android:elevation="22dp"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/girl"
+            android:layout_marginStart="90dp"
+            android:contentDescription="story"
+            android:clipToOutline="true"/>
+
+        <ImageButton
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:background="@drawable/circle_button"
+            android:elevation="22dp"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/girl"
+            android:layout_marginStart="175dp"
+            android:contentDescription="story"
+            android:clipToOutline="true"/>
+
+        <ImageButton
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:background="@drawable/circle_button"
+            android:elevation="22dp"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/girl"
+            android:layout_marginStart="260dp"
+            android:contentDescription="story"
+            android:clipToOutline="true"/>
+
+        <ImageButton
+            android:layout_width="75dp"
+            android:layout_height="75dp"
+            android:background="@drawable/circle_button"
+            android:elevation="22dp"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/girl"
+            android:layout_marginStart="340dp"
+            android:contentDescription="story"
+            android:clipToOutline="true"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/row4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="10dp">
+
+        <ImageButton
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/circle_button"
+            android:elevation="22dp"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/girl"
+            android:contentDescription="Profile"
+            android:layout_marginStart="20dp"
+
+            android:clipToOutline="true"/>
+
+        <ImageButton
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@color/white"
+            android:elevation="22dp"
+            android:padding="2dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/options"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="30dp"
+            android:contentDescription="options"
+        android:clipToOutline="true" />
+
+        <TextView
+            android:id="@+id/name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/username"
+            android:textColor="#000000"
+            android:textSize="18sp"
+            android:layout_marginTop="0dp"
+            android:layout_marginStart="70dp"
+            />
+        <TextView
+            android:id="@+id/address"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/location"
+            android:textColor="#000000"
+            android:textSize="12sp"
+            android:layout_below="@id/name"
+            android:layout_marginTop="0dp"
+            android:layout_marginStart="70dp"
+            />
+        <ImageView
+            android:id="@+id/post"
+            android:layout_width="1050dp"
+            android:layout_height="350dp"
+            android:src="@drawable/cam2"
+
+
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="10dp"
+            android:layout_below="@id/address"
+            android:contentDescription="post"
+            android:scaleType="centerCrop"
+
+            />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/row5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/row4"
+        android:layout_marginTop="3dp">
+
+        <ImageView
+            android:id="@+id/like"
+            android:layout_width="35dp"
+            android:layout_height="38dp"
+            android:src="@drawable/like"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="12dp"
+            android:contentDescription="like"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:id="@+id/comment"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/comment"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="52dp"
+            android:contentDescription="comment"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:id="@+id/send_to"
+            android:layout_width="38dp"
+            android:layout_height="48dp"
+            android:src="@drawable/send_to"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="85dp"
+            android:contentDescription="forward"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:id="@+id/Swipe"
+            android:layout_width="38dp"
+            android:layout_height="48dp"
+            android:src="@drawable/red_dots"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="175dp"
+            android:contentDescription="swipe"
+            android:layout_centerVertical="true"/>
+
+        <ImageView
+            android:id="@+id/send_to_2"
+            android:layout_width="38dp"
+            android:layout_height="48dp"
+            android:src="@drawable/save"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="15dp"
+            android:contentDescription="options"
+            android:layout_centerVertical="true"/>
+
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/row6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/row5"
+        android:layout_marginTop="3dp">
+
+        <ImageView
+            android:id="@+id/profile"
+            android:layout_width="34dp"
+            android:layout_height="30dp"
+            android:layout_alignParentStart="true"
+            android:scaleType="centerCrop"
+            android:layout_marginStart="12dp"
+            android:src="@drawable/girl"
+            android:background="@drawable/circle_background"
+            android:clipToOutline="true"
+            />
+
+        <TextView
+            android:id="@+id/interactions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/interactions"
+            android:textColor="#000000"
+            android:textSize="15sp"
+            android:layout_marginTop="3dp"
+            android:layout_marginStart="50dp"
+            />
+
+
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/row7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/row6"
+        android:layout_marginTop="3dp">
+
+        <TextView
+            android:id="@+id/caption"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/caption"
+            android:textColor="#000000"
+            android:textSize="15sp"
+            android:layout_marginTop="3dp"
+            android:layout_marginStart="12dp"
+            />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/row8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/row7"
+        android:layout_marginTop="3dp">
+
+        <ImageView
+            android:id="@+id/offwhite_line"
+            android:layout_width="400dp"
+            android:layout_height="12dp"
+            android:layout_alignParentStart="true"
+            android:scaleType="centerCrop"
+            android:layout_marginStart="1dp"
+            android:src="@drawable/offwhite_line"
+            android:background="@drawable/circle_background"
+            android:clipToOutline="true"
+            />
+
+
+
+
+    </RelativeLayout>
+
+
+    <RelativeLayout
+        android:id="@+id/row9"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/row7"
+        android:background="#FFFFFF"
+        android:layout_marginTop="3dp">
+
+        <ImageButton
+            android:id="@+id/house_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@color/white"
+            android:elevation="22dp"
+            android:padding="0dp"
+            android:src="@drawable/house_shape"
+            android:scaleType="centerCrop"
+            android:contentDescription="home_button"
+            android:layout_marginStart="20dp"
+            android:clipToOutline="true" />
+
+        <ImageButton
+            android:id="@+id/search_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@color/white"
+            android:elevation="22dp"
+            android:padding="0dp"
+            android:src="@drawable/search_shape"
+            android:scaleType="centerCrop"
+            android:contentDescription="search_button"
+            android:layout_marginStart="100dp"
+            android:clipToOutline="true" />
+
+        <ImageButton
+            android:id="@+id/icon_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@color/white"
+            android:elevation="22dp"
+            android:padding="0dp"
+            android:src="@drawable/m_icon"
+            android:scaleType="centerCrop"
+            android:contentDescription="add_button"
+            android:layout_marginStart="180dp"
+            android:clipToOutline="true" />
+
+        <ImageButton
+            android:id="@+id/heart_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@color/white"
+            android:elevation="22dp"
+            android:padding="5dp"
+            android:src="@drawable/heart_icon"
+            android:scaleType="centerCrop"
+            android:contentDescription="heart_button"
+            android:layout_marginStart="260dp"
+            android:clipToOutline="true" />
+
+        <ImageButton
+            android:id="@+id/profile_button"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/circle_button"
+            android:elevation="22dp"
+            android:padding="0dp"
+            android:src="@drawable/girl"
+            android:scaleType="centerCrop"
+            android:contentDescription="Profile_button"
+            android:layout_marginStart="340dp"
+            android:clipToOutline="true" />
+
+    </RelativeLayout>
+
+
+
+</LinearLayout>
