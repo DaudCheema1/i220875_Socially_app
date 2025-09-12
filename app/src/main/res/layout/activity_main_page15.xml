@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity_page15">
+
+    <RelativeLayout
+        android:id="@+id/row2"
+        android:layout_width="416dp"
+        android:layout_height="63dp"
+        android:layout_marginTop="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        >
+
+        <TextView
+            android:id="@+id/edit_profile_sign"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="160dp"
+            android:fontFamily="sans-serif"
+            android:text="Edit Profile"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:textSize="25sp" />
+
+
+
+
+
+
+        <TextView
+            android:id="@+id/Done_sign"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="15dp"
+            android:fontFamily="sans-serif"
+            android:text="Done"
+            android:layout_alignParentEnd="true"
+            android:textColor="#93363B"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/Cancel_sign"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="15dp"
+            android:fontFamily="sans-serif"
+            android:text="Cancel"
+            android:layout_alignParentStart="true"
+            android:textColor="#000000"
+            android:textSize="25sp" />
+
+
+    </RelativeLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="8dp"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/row2" />
+
+    <ImageView
+        android:id="@+id/profile"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="144dp"
+        android:layout_marginTop="80dp"
+        android:background="@drawable/circle_background"
+        android:clipToOutline="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/story_pic4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/row2" />
+
+
+    <TextView
+        android:id="@+id/change_profile_sign"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="108dp"
+        android:layout_marginTop="12dp"
+        android:fontFamily="sans-serif"
+        android:text="Change Profile Photo"
+        android:textColor="#93363B"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/profile" />
+
+
+    <TextView
+        android:id="@+id/Name_sign"
+        android:layout_width="88dp"
+        android:layout_height="49dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:text="Name"
+        android:textColor="#000000"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/change_profile_sign" />
+
+
+    <EditText
+        android:id="@+id/name_hint"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="196dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="sans-serif"
+        android:hint="Jacob West"
+        android:inputType="textPersonName"
+        android:maxLines="1"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/change_profile_sign" />
+
+    <View
+        android:id="@+id/name_view"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="92dp"
+        android:layout_marginTop="228dp"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toEndOf="@id/Name_sign"
+        app:layout_constraintTop_toBottomOf="@id/row2" />
+
+    <TextView
+        android:id="@+id/Username_sign"
+        android:layout_width="118dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:text="Username"
+        android:textColor="#000000"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/Name_sign" />
+
+
+    <EditText
+        android:id="@+id/username_edit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="196dp"
+        android:layout_marginTop="32dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="sans-serif"
+        android:hint="Jacob_w"
+        android:inputType="textPersonName"
+        android:maxLines="1"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/name_view" />
+
+    <View
+        android:id="@+id/username_view"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="122dp"
+        android:layout_marginTop="10dp"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toEndOf="@id/Username_sign"
+        app:layout_constraintTop_toBottomOf="@id/username_edit" />
+
+    <TextView
+        android:id="@+id/Website_sign"
+        android:layout_width="118dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:text="Website"
+        android:textColor="#000000"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/Username_sign" />
+
+
+    <EditText
+        android:id="@+id/website_edit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="196dp"
+        android:layout_marginTop="32dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="sans-serif"
+        android:hint="Jacobw@gmail.com"
+        android:inputType="textPersonName"
+        android:maxLines="1"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/username_view" />
+
+    <View
+        android:id="@+id/website_view"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="122dp"
+        android:layout_marginTop="60dp"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toEndOf="@id/Website_sign"
+        app:layout_constraintTop_toBottomOf="@id/username_view" />
+
+
+    <TextView
+        android:id="@+id/Bio_sign"
+        android:layout_width="118dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:text="Bio"
+        android:textColor="#000000"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/Website_sign" />
+
+
+    <View
+        android:id="@+id/Bio_view"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="122dp"
+        android:layout_marginTop="60dp"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toEndOf="@id/Bio_sign"
+        app:layout_constraintTop_toBottomOf="@id/website_view" />
+
+    <View
+        android:id="@+id/middle_line"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="0dp"
+        android:layout_marginTop="12dp"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/Bio_sign" />
+
+
+    <TextView
+        android:id="@+id/switch_sign"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:text="Switch to Professional Account"
+        android:layout_alignParentStart="true"
+        android:textColor="#93363B"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/middle_line"
+        />
+
+
+    <TextView
+        android:id="@+id/private_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="10dp"
+        android:fontFamily="sans-serif"
+        android:text="Private information"
+        android:layout_marginTop="15dp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/switch_sign"
+        />
+
+    <TextView
+        android:id="@+id/Email_sign"
+        android:layout_width="118dp"
+        android:layout_height="55dp"
+        android:layout_alignParentStart="true"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:text="Email"
+        android:textColor="#000000"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/private_info" />
+
+
+    <EditText
+        android:id="@+id/email_edit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="196dp"
+        android:layout_marginTop="15dp"
+        android:layout_alignParentStart="true"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="sans-serif"
+        android:hint="Jacobw@gmail.com"
+        android:inputType="textPersonName"
+        android:maxLines="1"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/private_info" />
+
+    <View
+        android:id="@+id/email_view"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="122dp"
+        android:layout_marginTop="8dp"
+        android:layout_alignParentStart="true"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toEndOf="@id/Website_sign"
+        app:layout_constraintTop_toBottomOf="@id/email_edit" />
+
+    <TextView
+        android:id="@+id/phone_sign"
+        android:layout_width="118dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:text="Phone"
+        android:textColor="#000000"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/Email_sign" />
+
+
+    <EditText
+        android:id="@+id/phone_edit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="196dp"
+        android:layout_marginTop="35dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="sans-serif"
+        android:hint="0300 8309137"
+        android:inputType="textPersonName"
+        android:maxLines="1"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/phone_sign"
+        app:layout_constraintTop_toBottomOf="@id/email_view" />
+
+    <View
+        android:id="@+id/phone_view"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="122dp"
+        android:layout_marginTop="5dp"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toEndOf="@id/phone_sign"
+        app:layout_constraintTop_toBottomOf="@id/phone_edit" />
+
+    <TextView
+        android:id="@+id/gender_sign"
+        android:layout_width="118dp"
+        android:layout_height="55dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="15dp"
+        android:fontFamily="sans-serif"
+        android:text="Gender"
+        android:textColor="#000000"
+        android:textSize="25sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/phone_sign" />
+
+
+    <EditText
+        android:id="@+id/gender_edit"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="226dp"
+        android:layout_marginTop="35dp"
+        android:layout_weight="1"
+        android:background="@android:color/transparent"
+        android:fontFamily="sans-serif"
+        android:hint="Male"
+        android:inputType="textPersonName"
+        android:maxLines="1"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="@id/gender_sign"
+        app:layout_constraintTop_toBottomOf="@id/phone_view" />
+
+    <View
+        android:id="@+id/gender_view"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginStart="122dp"
+        android:layout_marginTop="5dp"
+        android:background="#FFE0E0E0"
+        app:layout_constraintStart_toEndOf="@id/gender_sign"
+        app:layout_constraintTop_toBottomOf="@id/gender_edit" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

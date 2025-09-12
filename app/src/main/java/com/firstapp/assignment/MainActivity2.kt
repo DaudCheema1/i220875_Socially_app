@@ -1,6 +1,8 @@
 package com.firstapp.assignment
 
+import android.content.Intent
 import android.os.Bundle
+import android.widget.Button
 import com.google.android.material.snackbar.Snackbar
 import androidx.appcompat.app.AppCompatActivity
 import androidx.navigation.findNavController
@@ -20,6 +22,11 @@ class MainActivity2 : AppCompatActivity() {
         binding = ActivityMain2Binding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        val searchButton = findViewById<Button>(R.id.btn1)
+        searchButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_Signup::class.java)
+            startActivity(intent)
+        }
 
         val navController = findNavController(R.id.nav_host_fragment_content_main)
         appBarConfiguration = AppBarConfiguration(navController.graph)

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="128b926b-8e38-4f2e-8124-a3677c96f7ee" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page11.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page12.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page13.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page14.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page15.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page16.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page18.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page19.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page3.kt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/arrow.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/arrow_down.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/black_search_icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/camera_page18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/cover_image.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/cross.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/cross_button.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/cross_button2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/cube_shape.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/gray_background.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/ic_activity.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/ic_add_post.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/ic_browse.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/ic_create.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/ic_more.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/ic_send.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/img.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/img_1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic10.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic11.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic12.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic13.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic14.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic8.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/landscape_pic9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/left_arrow.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/plus.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/red_line.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/rounded_border.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/searchbar_page18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/shaded_profile_pic.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/share_page18.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/story_pic1.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/story_pic2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/story_pic3.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/drawable/story_pic4.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page11.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page12.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page13.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page14.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page15.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page16.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page18.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page19.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page9.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/deploymentTargetSelector.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/deploymentTargetSelector.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/AndroidManifest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/AndroidManifest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity2.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity2.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivityPage3.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page9.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivityPage4.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page4.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivityPage6.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page6.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivityPage7.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page7.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_Signup.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_Signup.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page5.kt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/firstapp/assignment/MainActivity_page5.kt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/drawable/button.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/drawable/button.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/drawable/square_button.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/drawable/square_button.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/layout/activity_main_page3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/layout/activity_main_page4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page4.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/layout/activity_main_page5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page5.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/layout/activity_main_page6.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page6.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/layout/activity_main_page7.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/layout/activity_main_page7.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/layout/activity_signup.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/layout/activity_signup.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/res/values/strings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/res/values/strings.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
+  <component name="ProjectId" id="32bZGBiCFhYYjpaK6yWdlAVXtCj" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "android.gradle.sync.needed": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "last_opened_file_path": "C:/Users/Daud Cheema/AndroidStudioProjects/Assignment2/app"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="128b926b-8e38-4f2e-8124-a3677c96f7ee" name="Changes" comment="" />
+      <created>1757691133689</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757691133689</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -4,10 +4,9 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:weightSum="10"
     android:orientation="vertical"
     android:background="#FFFFFF"
-    tools:context=".MainActivityPage6">
+    tools:context=".MainActivity_page6">
 
 
     <RelativeLayout
@@ -27,7 +26,6 @@
             android:drawableStart="@drawable/search_shape"
             android:padding="6dp"
             android:text=" Search"
-
             android:textColor="#93363B"
             android:textSize="12sp" />
 
@@ -110,7 +108,19 @@
 
     </RelativeLayout>
 
-    <RelativeLayout
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:contentDescription="Used for scrolling."
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+        <RelativeLayout
         android:id="@+id/row3"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -118,7 +128,7 @@
         android:layout_marginTop="2dp">
 
         <ImageView
-            android:id="@+id/Image1"
+            android:id="@+id/Image31"
             android:layout_width="160dp"
             android:layout_height="160dp"
             android:src="@drawable/girl"
@@ -128,7 +138,7 @@
             android:padding="1dp"/>
 
         <ImageView
-            android:id="@+id/Image2"
+            android:id="@+id/Image32"
             android:layout_width="280dp"
             android:layout_height="280dp"
             android:src="@drawable/girl"
@@ -138,7 +148,7 @@
             android:padding="1dp"/>
 
         <ImageView
-            android:id="@+id/Image3"
+            android:id="@+id/Image33"
             android:layout_width="160dp"
             android:layout_height="117dp"
             android:src="@drawable/girl"
@@ -154,12 +164,11 @@
         android:id="@+id/row4"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/row3"
         android:background="#FFFFFF"
         android:layout_marginTop="2dp">
 
         <ImageView
-            android:id="@+id/Image4"
+            android:id="@+id/Image41"
             android:layout_width="160dp"
             android:layout_height="160dp"
             android:src="@drawable/girl"
@@ -169,7 +178,7 @@
             android:padding="1dp"/>
 
         <ImageView
-            android:id="@+id/Image5"
+            android:id="@+id/Image42"
             android:layout_width="280dp"
             android:layout_height="280dp"
             android:src="@drawable/girl"
@@ -179,7 +188,7 @@
             android:padding="1dp"/>
 
         <ImageView
-            android:id="@+id/Image6"
+            android:id="@+id/Image43"
             android:layout_width="160dp"
             android:layout_height="117dp"
             android:src="@drawable/girl"
@@ -191,12 +200,58 @@
 
     </RelativeLayout>
 
+
+            <RelativeLayout
+                android:id="@+id/row6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FFFFFF"
+                android:layout_marginTop="2dp">
+
+                <ImageView
+                    android:id="@+id/Image61"
+                    android:layout_width="160dp"
+                    android:layout_height="160dp"
+                    android:src="@drawable/girl"
+                    android:background="@color/white"
+                    android:scaleType="centerCrop"
+                    android:layout_marginStart="0dp"
+                    android:padding="1dp"/>
+
+                <ImageView
+                    android:id="@+id/Image62"
+                    android:layout_width="280dp"
+                    android:layout_height="280dp"
+                    android:src="@drawable/girl"
+                    android:background="@color/white"
+                    android:scaleType="centerCrop"
+                    android:layout_marginStart="160dp"
+                    android:padding="1dp"/>
+
+                <ImageView
+                    android:id="@+id/Image63"
+                    android:layout_width="160dp"
+                    android:layout_height="117dp"
+                    android:src="@drawable/girl"
+                    android:background="@color/white"
+                    android:scaleType="centerCrop"
+                    android:layout_marginStart="0dp"
+                    android:layout_marginTop="163dp"
+                    android:padding="1dp"/>
+
+            </RelativeLayout>
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
     <RelativeLayout
         android:id="@+id/row5"
-        android:layout_width="match_parent"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:background="#FFFFFF"
-        android:layout_below="@+id/row4"
         android:layout_alignParentEnd="true"
         android:layout_marginTop="0dp">
 
@@ -207,6 +262,7 @@
             android:background="@color/white"
             android:elevation="22dp"
             android:padding="0dp"
+            android:layout_weight="1"
             android:src="@drawable/house_shape"
             android:scaleType="centerCrop"
             android:contentDescription="home_button"
@@ -220,6 +276,8 @@
             android:background="@color/white"
             android:elevation="22dp"
             android:padding="0dp"
+            android:layout_weight="1"
+
             android:src="@drawable/search_shape"
             android:scaleType="centerCrop"
             android:contentDescription="search_button"
@@ -233,6 +291,8 @@
             android:background="@color/white"
             android:elevation="22dp"
             android:padding="0dp"
+            android:layout_weight="1"
+
             android:src="@drawable/m_icon"
             android:scaleType="centerCrop"
             android:contentDescription="add_button"
@@ -246,6 +306,8 @@
             android:background="@color/white"
             android:elevation="22dp"
             android:padding="5dp"
+            android:layout_weight="1"
+
             android:src="@drawable/heart_icon"
             android:scaleType="centerCrop"
             android:contentDescription="heart_button"
@@ -259,6 +321,7 @@
             android:background="@drawable/circle_button"
             android:elevation="22dp"
             android:padding="0dp"
+            android:layout_weight="1"
             android:src="@drawable/girl"
             android:scaleType="centerCrop"
             android:contentDescription="Profile_button"

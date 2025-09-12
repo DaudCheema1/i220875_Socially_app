@@ -12,16 +12,49 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Assignment">
         <activity
-            android:name=".MainActivityPage7"
+            android:name=".MainActivity_page19"
             android:exported="false" />
         <activity
-            android:name=".MainActivityPage6"
+            android:name=".MainActivity_page18"
             android:exported="false" />
         <activity
-            android:name=".MainActivityPage4"
+            android:name=".MainActivity_page16"
             android:exported="false" />
         <activity
-            android:name=".MainActivityPage3"
+            android:name=".MainActivity_page15"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page14"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page13"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page12"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivityPage112"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page11"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page9"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page8"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page7"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page6"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page4"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
             android:exported="false" />
         <activity
             android:name=".MainActivity_Signup"
@@ -41,7 +74,7 @@
             android:exported="false"
             android:theme="@style/Theme.Assignment" />
         <activity
-            android:name=".MainActivity"
+            android:name=".MainActivity_page3"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

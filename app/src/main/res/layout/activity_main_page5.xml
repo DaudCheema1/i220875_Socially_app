@@ -5,7 +5,6 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:weightSum="10"
     android:orientation="vertical"
     android:background="#FFFFFF"
     tools:context=".MainActivity_page5">
@@ -143,7 +142,7 @@
             android:layout_height="48dp"
             android:background="@color/white"
             android:elevation="22dp"
-            android:padding="2dp"
+            android:padding="5dp"
             android:scaleType="centerCrop"
             android:src="@drawable/options"
             android:layout_alignParentEnd="true"
@@ -155,12 +154,11 @@
             android:id="@+id/name"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:layout_marginStart="70dp"
+            android:layout_marginTop="0dp"
             android:text="@string/username"
             android:textColor="#000000"
-            android:textSize="18sp"
-            android:layout_marginTop="0dp"
-            android:layout_marginStart="70dp"
-            />
+            android:textSize="18sp" />
         <TextView
             android:id="@+id/address"
             android:layout_width="wrap_content"
@@ -294,7 +292,7 @@
             android:id="@+id/caption"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/caption"
+            android:text="@string/status_text_7"
             android:textColor="#000000"
             android:textSize="15sp"
             android:layout_marginTop="3dp"
@@ -313,7 +311,7 @@
         <ImageView
             android:id="@+id/offwhite_line"
             android:layout_width="400dp"
-            android:layout_height="12dp"
+            android:layout_height="42dp"
             android:layout_alignParentStart="true"
             android:scaleType="centerCrop"
             android:layout_marginStart="1dp"
@@ -322,87 +320,92 @@
             android:clipToOutline="true"
             />
 
+        <RelativeLayout
+            android:id="@+id/row9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentBottom="true"
+            android:layout_marginTop="33dp"
+            android:background="#FFFFFF">
 
+            <ImageButton
+                android:id="@+id/house_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_alignParentBottom="true"
+                android:layout_marginStart="20dp"
+                android:padding="5dp"
+                android:background="@color/white"
+                android:contentDescription="home_button"
+                android:elevation="22dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/house_shape" />
+
+            <ImageButton
+                android:id="@+id/search_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="100dp"
+                android:background="@color/white"
+                android:clipToOutline="true"
+                android:contentDescription="search_button"
+                android:layout_alignParentBottom="true"
+
+                android:elevation="22dp"
+                android:padding="8dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/search_shape" />
+
+            <ImageButton
+                android:id="@+id/icon_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="180dp"
+                android:background="@color/white"
+                android:clipToOutline="true"
+                android:contentDescription="add_button"
+                android:layout_alignParentBottom="true"
+
+                android:elevation="22dp"
+                android:padding="5dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/m_icon" />
+
+            <ImageButton
+                android:id="@+id/heart_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="260dp"
+                android:background="@color/white"
+                android:clipToOutline="true"
+                android:contentDescription="heart_button"
+                android:layout_alignParentBottom="true"
+
+                android:elevation="22dp"
+                android:padding="7dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/heart_icon" />
+
+            <ImageButton
+                android:id="@+id/profile_button"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="340dp"
+                android:background="@drawable/circle_button"
+                android:clipToOutline="true"
+                android:layout_alignParentBottom="true"
+
+                android:contentDescription="Profile_button"
+                android:elevation="22dp"
+                android:padding="0dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/girl" />
+
+        </RelativeLayout>
 
 
     </RelativeLayout>
-
-
-    <RelativeLayout
-        android:id="@+id/row9"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_below="@id/row7"
-        android:background="#FFFFFF"
-        android:layout_marginTop="3dp">
-
-        <ImageButton
-            android:id="@+id/house_button"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:background="@color/white"
-            android:elevation="22dp"
-            android:padding="0dp"
-            android:src="@drawable/house_shape"
-            android:scaleType="centerCrop"
-            android:contentDescription="home_button"
-            android:layout_marginStart="20dp"
-            android:clipToOutline="true" />
-
-        <ImageButton
-            android:id="@+id/search_button"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:background="@color/white"
-            android:elevation="22dp"
-            android:padding="0dp"
-            android:src="@drawable/search_shape"
-            android:scaleType="centerCrop"
-            android:contentDescription="search_button"
-            android:layout_marginStart="100dp"
-            android:clipToOutline="true" />
-
-        <ImageButton
-            android:id="@+id/icon_button"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:background="@color/white"
-            android:elevation="22dp"
-            android:padding="0dp"
-            android:src="@drawable/m_icon"
-            android:scaleType="centerCrop"
-            android:contentDescription="add_button"
-            android:layout_marginStart="180dp"
-            android:clipToOutline="true" />
-
-        <ImageButton
-            android:id="@+id/heart_button"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:background="@color/white"
-            android:elevation="22dp"
-            android:padding="5dp"
-            android:src="@drawable/heart_icon"
-            android:scaleType="centerCrop"
-            android:contentDescription="heart_button"
-            android:layout_marginStart="260dp"
-            android:clipToOutline="true" />
-
-        <ImageButton
-            android:id="@+id/profile_button"
-            android:layout_width="48dp"
-            android:layout_height="48dp"
-            android:background="@drawable/circle_button"
-            android:elevation="22dp"
-            android:padding="0dp"
-            android:src="@drawable/girl"
-            android:scaleType="centerCrop"
-            android:contentDescription="Profile_button"
-            android:layout_marginStart="340dp"
-            android:clipToOutline="true" />
-
-    </RelativeLayout>
-
 
 
 </LinearLayout>

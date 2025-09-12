@@ -5,10 +5,9 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:weightSum="10"
     android:orientation="vertical"
     android:background="#FFFFFF"
-    tools:context=".MainActivityPage3">
+    tools:context=".MainActivity_page3">
 
     <TextView
         android:layout_width="wrap_content"
@@ -59,12 +58,13 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginStart="110dp"
+        android:gravity="center"
+        android:layout_marginTop="6dp"
         android:text="Switch Accounts"
         android:textColor="#93363B"
-        android:layout_marginTop="6dp"
-        android:layout_marginStart="110dp"
-        android:textStyle="bold"
-        android:textSize="22sp" />
+        android:textSize="22sp"
+        android:textStyle="bold" />
 
     <ImageView
         android:id="@+id/offwhite_line"

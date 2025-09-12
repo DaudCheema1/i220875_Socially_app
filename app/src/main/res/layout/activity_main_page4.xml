@@ -4,10 +4,9 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:weightSum="10"
     android:orientation="vertical"
     android:background="#FFFFFF"
-    tools:context=".MainActivityPage4">
+    tools:context=".MainActivity_page4">
 
 
     <TextView
