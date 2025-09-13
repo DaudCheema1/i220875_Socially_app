@@ -12,6 +12,24 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Assignment">
         <activity
+            android:name=".MainActivity_page21"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page17"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_Login"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page10"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page9"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity_page20"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity_page19"
             android:exported="false" />
         <activity
@@ -33,13 +51,10 @@
             android:name=".MainActivity_page12"
             android:exported="false" />
         <activity
-            android:name=".MainActivityPage112"
-            android:exported="false" />
-        <activity
             android:name=".MainActivity_page11"
             android:exported="false" />
         <activity
-            android:name=".MainActivity_page9"
+            android:name=".MainActivity_backup_2"
             android:exported="false" />
         <activity
             android:name=".MainActivity_page8"

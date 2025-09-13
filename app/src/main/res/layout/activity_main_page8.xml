@@ -41,9 +41,9 @@
 
         <ImageView
             android:id="@+id/left_arrow"
-            android:layout_width="25dp"
-            android:layout_height="35dp"
-            android:layout_marginTop="8dp"
+            android:layout_width="45dp"
+            android:layout_height="55dp"
+            android:layout_alignParentStart="true"
             android:layout_marginStart="10dp"
             android:background="@color/white"
             android:contentDescription="left_arrow button"
@@ -113,7 +113,7 @@
             android:scaleType="centerCrop"
             android:layout_marginStart="20dp"
             android:layout_marginTop="10dp"
-            android:src="@drawable/girl"
+            android:src="@drawable/message_profile_pic1"
             android:background="@drawable/circle_background"
             android:clipToOutline="true"
             />
@@ -126,16 +126,16 @@
             android:layout_marginStart="110dp"
             android:fontFamily="sans-serif-medium"
             android:textColor="#000000"
-            android:textSize="15sp" />
+            android:textSize="20sp" />
 
         <TextView
-            android:layout_width="128dp"
+            android:layout_width="148dp"
             android:layout_height="38dp"
             android:text="Have a nice day Bro!!!"
-            android:layout_marginTop="42dp"
+            android:layout_marginTop="45dp"
             android:layout_marginStart="110dp"
             android:textColor="#000000"
-            android:textSize="13sp" />
+            android:textSize="15sp" />
 
         <TextView
             android:layout_width="118dp"
@@ -179,7 +179,7 @@
             android:scaleType="centerCrop"
             android:layout_marginStart="20dp"
             android:layout_marginTop="10dp"
-            android:src="@drawable/girl"
+            android:src="@drawable/message_profile_pic2"
             android:background="@drawable/circle_background"
             android:clipToOutline="true"
             />
@@ -187,21 +187,21 @@
         <TextView
             android:layout_width="78dp"
             android:layout_height="38dp"
-            android:text="David"
+            android:text="Joshua_w"
             android:layout_marginTop="23dp"
             android:layout_marginStart="110dp"
             android:fontFamily="sans-serif-medium"
             android:textColor="#000000"
-            android:textSize="15sp" />
+            android:textSize="20sp" />
 
         <TextView
-            android:layout_width="128dp"
-            android:layout_height="38dp"
-            android:text="Have a nice day Bro!!!"
-            android:layout_marginTop="42dp"
+            android:layout_width="148dp"
+            android:layout_height="30dp"
             android:layout_marginStart="110dp"
+            android:layout_marginTop="43dp"
+            android:text="I heard this movie is g..."
             android:textColor="#000000"
-            android:textSize="13sp" />
+            android:textSize="15sp" />
 
         <TextView
             android:layout_width="118dp"
@@ -245,7 +245,7 @@
             android:scaleType="centerCrop"
             android:layout_marginStart="20dp"
             android:layout_marginTop="10dp"
-            android:src="@drawable/girl"
+            android:src="@drawable/message_profile_pic3"
             android:background="@drawable/circle_background"
             android:clipToOutline="true"
             />
@@ -253,26 +253,26 @@
         <TextView
             android:layout_width="78dp"
             android:layout_height="38dp"
-            android:text="David"
-            android:layout_marginTop="23dp"
             android:layout_marginStart="110dp"
+            android:layout_marginTop="23dp"
             android:fontFamily="sans-serif-medium"
+            android:text="Leo"
             android:textColor="#000000"
-            android:textSize="15sp" />
+            android:textSize="20sp" />
 
         <TextView
             android:layout_width="128dp"
             android:layout_height="38dp"
-            android:text="Have a nice day Bro!!!"
-            android:layout_marginTop="42dp"
+            android:text="See you later...."
+            android:layout_marginTop="45dp"
             android:layout_marginStart="110dp"
             android:textColor="#000000"
-            android:textSize="13sp" />
+            android:textSize="15sp" />
 
         <TextView
             android:layout_width="118dp"
             android:layout_height="38dp"
-            android:text=".now"
+            android:text=".15m"
             android:layout_marginTop="35dp"
             android:layout_marginStart="310dp"
             android:textColor="#000000"
@@ -311,7 +311,7 @@
             android:scaleType="centerCrop"
             android:layout_marginStart="20dp"
             android:layout_marginTop="10dp"
-            android:src="@drawable/girl"
+            android:src="@drawable/message_profile_pic4"
             android:background="@drawable/circle_background"
             android:clipToOutline="true"
             />
@@ -319,26 +319,26 @@
         <TextView
             android:layout_width="78dp"
             android:layout_height="38dp"
-            android:text="David"
+            android:text="Martin"
             android:layout_marginTop="23dp"
             android:layout_marginStart="110dp"
             android:fontFamily="sans-serif-medium"
             android:textColor="#000000"
-            android:textSize="15sp" />
+            android:textSize="20sp" />
 
         <TextView
             android:layout_width="128dp"
             android:layout_height="38dp"
-            android:text="Have a nice day Bro!!!"
-            android:layout_marginTop="42dp"
+            android:text="Sounds good!!!"
+            android:layout_marginTop="45dp"
             android:layout_marginStart="110dp"
             android:textColor="#000000"
-            android:textSize="13sp" />
+            android:textSize="15sp" />
 
         <TextView
             android:layout_width="118dp"
             android:layout_height="38dp"
-            android:text=".now"
+            android:text=".20m"
             android:layout_marginTop="35dp"
             android:layout_marginStart="310dp"
             android:textColor="#000000"
@@ -377,7 +377,7 @@
             android:scaleType="centerCrop"
             android:layout_marginStart="20dp"
             android:layout_marginTop="10dp"
-            android:src="@drawable/girl"
+            android:src="@drawable/message_profile_pic5"
             android:background="@drawable/circle_background"
             android:clipToOutline="true"
             />
@@ -385,26 +385,26 @@
         <TextView
             android:layout_width="78dp"
             android:layout_height="38dp"
-            android:text="David"
+            android:text="Jason"
             android:layout_marginTop="23dp"
             android:layout_marginStart="110dp"
             android:fontFamily="sans-serif-medium"
             android:textColor="#000000"
-            android:textSize="15sp" />
+            android:textSize="20sp" />
 
         <TextView
-            android:layout_width="128dp"
-            android:layout_height="38dp"
-            android:text="Have a nice day Bro!!!"
-            android:layout_marginTop="42dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
             android:layout_marginStart="110dp"
+            android:layout_marginTop="45dp"
+            android:text="The new dsign looks c..."
             android:textColor="#000000"
-            android:textSize="13sp" />
+            android:textSize="15sp" />
 
         <TextView
             android:layout_width="118dp"
             android:layout_height="38dp"
-            android:text=".now"
+            android:text=".1m"
             android:layout_marginTop="35dp"
             android:layout_marginStart="310dp"
             android:textColor="#000000"
@@ -443,7 +443,7 @@
             android:scaleType="centerCrop"
             android:layout_marginStart="20dp"
             android:layout_marginTop="10dp"
-            android:src="@drawable/girl"
+            android:src="@drawable/message_profile_pic6"
             android:background="@drawable/circle_background"
             android:clipToOutline="true"
             />
@@ -451,26 +451,26 @@
         <TextView
             android:layout_width="78dp"
             android:layout_height="38dp"
-            android:text="David"
+            android:text="Ian"
             android:layout_marginTop="23dp"
             android:layout_marginStart="110dp"
             android:fontFamily="sans-serif-medium"
             android:textColor="#000000"
-            android:textSize="15sp" />
+            android:textSize="20sp" />
 
         <TextView
             android:layout_width="128dp"
             android:layout_height="38dp"
-            android:text="Have a nice day Bro!!!"
-            android:layout_marginTop="42dp"
+            android:text="Thank you, Bro!!!"
+            android:layout_marginTop="45dp"
             android:layout_marginStart="110dp"
             android:textColor="#000000"
-            android:textSize="13sp" />
+            android:textSize="15sp" />
 
         <TextView
             android:layout_width="118dp"
             android:layout_height="38dp"
-            android:text=".now"
+            android:text=".2h"
             android:layout_marginTop="35dp"
             android:layout_marginStart="310dp"
             android:textColor="#000000"
@@ -505,24 +505,25 @@
             android:id="@+id/camera_6"
             android:layout_width="30dp"
             android:layout_height="35dp"
-            android:layout_marginTop="1dp"
             android:layout_centerHorizontal="true"
-            android:background="@color/white"
+            android:layout_marginTop="1dp"
             android:layout_marginEnd="12dp"
-            android:textColor="#93363B"
+            android:background="@color/white"
             android:contentDescription="camera button"
             android:scaleType="centerInside"
             android:src="@drawable/camera_3"
+            android:textColor="#93363B"
 
             />
 
         <TextView
             android:layout_width="118dp"
             android:layout_height="38dp"
-            android:text="Camera"
+            android:layout_marginStart="-12dp"
+            android:layout_marginLeft="-108dp"
             android:layout_marginTop="8dp"
             android:layout_toRightOf="@+id/camera_6"
-            android:layout_marginStart="-12dp"
+            android:text="Camera"
             android:textColor="#000000"
             android:textSize="18sp" />
 

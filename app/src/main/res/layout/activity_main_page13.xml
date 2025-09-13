@@ -46,7 +46,7 @@
             android:background="@drawable/circle_button"
             android:contentDescription="forward button"
             android:scaleType="centerInside"
-            android:src="@drawable/share_3" />
+            android:src="@drawable/union_page13" />
     </RelativeLayout>
 
     <ImageButton
@@ -61,7 +61,7 @@
         android:elevation="22dp"
         android:padding="0dp"
         android:scaleType="centerCrop"
-        android:src="@drawable/girl"
+        android:src="@drawable/profile_pic"
 
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/row2" />
@@ -183,12 +183,12 @@
     <TextView
         android:id="@+id/Bio_text_2"
         android:layout_width="280dp"
-        android:layout_height="28dp"
+        android:layout_height="58dp"
         android:layout_marginStart="24dp"
         android:layout_marginTop="232dp"
         android:fontFamily="sans-serif"
         android:textStyle="normal"
-        android:text="Digital goodies Designer"
+        android:text="Digital goodies Designer. Everything is designed."
         android:textColor="#000000"
         android:textSize="22sp"
         app:layout_constraintStart_toStartOf="parent"
@@ -325,7 +325,7 @@
                 android:layout_marginStart="2dp"
                 android:background="@color/white"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl"
+                android:src="@drawable/aethetic_pic1"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
                 app:layout_constraintEnd_toStartOf="@id/Image2"
@@ -339,7 +339,7 @@
                 android:layout_marginStart="2dp"
                 android:background="@color/white"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl"
+                android:src="@drawable/aethetic_pic2"
                 app:layout_constraintStart_toEndOf="@id/Image1"
                 app:layout_constraintTop_toTopOf="parent"
                 app:layout_constraintEnd_toStartOf="@id/Image3"
@@ -349,15 +349,14 @@
                 android:id="@+id/Image3"
                 android:layout_width="0dp"
                 android:layout_height="158dp"
-                android:layout_marginTop="8dp"
                 android:layout_marginStart="2dp"
+                android:layout_marginTop="8dp"
                 android:background="@color/white"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl"
-                app:layout_constraintStart_toEndOf="@id/Image2"
-                app:layout_constraintTop_toTopOf="parent"
+                android:src="@drawable/aethetic_pic3"
                 app:layout_constraintEnd_toEndOf="parent"
-                />
+                app:layout_constraintStart_toEndOf="@id/Image2"
+                app:layout_constraintTop_toTopOf="parent" />
 
             <ImageView
                 android:id="@+id/Image4"
@@ -367,7 +366,7 @@
                 android:layout_marginTop="2dp"
                 android:background="@color/white"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl"
+                android:src="@drawable/aethetic_pic4"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/Image1"
                 app:layout_constraintEnd_toStartOf="@id/Image5"
@@ -381,7 +380,7 @@
                 android:layout_marginTop="2dp"
                 android:background="@color/white"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl"
+                android:src="@drawable/aethetic_pic5"
                 app:layout_constraintEnd_toStartOf="@id/Image6"
                 app:layout_constraintStart_toEndOf="@id/Image4"
                 app:layout_constraintTop_toBottomOf="@id/Image2" />
@@ -394,7 +393,7 @@
                 android:layout_marginTop="2dp"
                 android:background="@color/white"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl"
+                android:src="@drawable/aethetic_pic6"
                 app:layout_constraintStart_toEndOf="@id/Image5"
                 app:layout_constraintTop_toBottomOf="@id/Image3"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -408,7 +407,7 @@
                 android:layout_marginTop="2dp"
                 android:background="@color/white"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl"
+                android:src="@drawable/aethetic_pic7"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@id/Image4"
                 app:layout_constraintEnd_toStartOf="@id/Image8"
@@ -422,7 +421,7 @@
                 android:layout_marginTop="2dp"
                 android:background="@color/white"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl"
+                android:src="@drawable/aethetic_pic8"
                 app:layout_constraintEnd_toStartOf="@id/Image9"
                 app:layout_constraintStart_toEndOf="@id/Image7"
                 app:layout_constraintTop_toBottomOf="@id/Image5" />
@@ -517,7 +516,7 @@
             android:elevation="22dp"
             android:padding="0dp"
             android:scaleType="centerCrop"
-            android:src="@drawable/girl" />
+            android:src="@drawable/profile_pic" />
 
     </RelativeLayout>
 

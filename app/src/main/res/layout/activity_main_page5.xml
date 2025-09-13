@@ -63,48 +63,52 @@
             android:elevation="22dp"
             android:padding="2dp"
             android:scaleType="centerCrop"
-            android:src="@drawable/girl"
+            android:src="@drawable/profile_pic"
             android:layout_marginStart="5dp"
             android:contentDescription="story"
             android:clipToOutline="true"/>
 
         <ImageButton
+            android:id="@+id/Story2"
             android:layout_width="75dp"
             android:layout_height="75dp"
             android:background="@drawable/circle_button"
             android:elevation="22dp"
             android:padding="2dp"
             android:scaleType="centerCrop"
-            android:src="@drawable/girl"
+            android:src="@drawable/story_image_page5"
             android:layout_marginStart="90dp"
             android:contentDescription="story"
             android:clipToOutline="true"/>
 
         <ImageButton
+            android:id="@+id/Story3"
             android:layout_width="75dp"
             android:layout_height="75dp"
             android:background="@drawable/circle_button"
             android:elevation="22dp"
             android:padding="2dp"
             android:scaleType="centerCrop"
-            android:src="@drawable/girl"
+            android:src="@drawable/message_profile_pic1"
             android:layout_marginStart="175dp"
             android:contentDescription="story"
             android:clipToOutline="true"/>
 
         <ImageButton
+            android:id="@+id/Story4"
             android:layout_width="75dp"
             android:layout_height="75dp"
             android:background="@drawable/circle_button"
             android:elevation="22dp"
             android:padding="2dp"
             android:scaleType="centerCrop"
-            android:src="@drawable/girl"
+            android:src="@drawable/message_profile_pic3"
             android:layout_marginStart="260dp"
             android:contentDescription="story"
             android:clipToOutline="true"/>
 
         <ImageButton
+            android:id="@+id/Story5"
             android:layout_width="75dp"
             android:layout_height="75dp"
             android:background="@drawable/circle_button"
@@ -124,9 +128,9 @@
 
         android:layout_marginTop="10dp">
 
-        <ImageButton
-            android:layout_width="48dp"
-            android:layout_height="48dp"
+        <ImageView
+            android:layout_width="38dp"
+            android:layout_height="38dp"
             android:background="@drawable/circle_button"
             android:elevation="22dp"
             android:padding="2dp"
@@ -137,10 +141,10 @@
 
             android:clipToOutline="true"/>
 
-        <ImageButton
+        <ImageView
             android:layout_width="48dp"
             android:layout_height="48dp"
-            android:background="@color/white"
+            android:background="@android:color/transparent"
             android:elevation="22dp"
             android:padding="5dp"
             android:scaleType="centerCrop"
@@ -174,11 +178,10 @@
             android:id="@+id/post"
             android:layout_width="1050dp"
             android:layout_height="350dp"
-            android:src="@drawable/cam2"
+            android:src="@drawable/insta_post"
 
 
             android:layout_alignParentEnd="true"
-            android:layout_marginEnd="10dp"
             android:layout_below="@id/address"
             android:contentDescription="post"
             android:scaleType="centerCrop"
@@ -400,7 +403,7 @@
                 android:elevation="22dp"
                 android:padding="0dp"
                 android:scaleType="centerCrop"
-                android:src="@drawable/girl" />
+                android:src="@drawable/profile_pic" />
 
         </RelativeLayout>
 

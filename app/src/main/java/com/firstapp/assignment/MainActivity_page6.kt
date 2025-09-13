@@ -2,6 +2,7 @@ package com.firstapp.assignment
 
 import android.content.Intent
 import android.os.Bundle
+import android.widget.EditText
 import android.widget.ImageButton
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
@@ -24,7 +25,13 @@ class MainActivity_page6 : AppCompatActivity() {
 
         val heartButton = findViewById<ImageButton>(R.id.heart_button)
         heartButton.setOnClickListener {
-            val intent = Intent(this, MainActivityPage112::class.java)
+            val intent = Intent(this, MainActivity_page11::class.java)
+            startActivity(intent)
+        }
+
+        val galleryButton = findViewById<ImageButton>(R.id.icon_button)
+        galleryButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page16::class.java)
             startActivity(intent)
         }
 
@@ -33,6 +40,13 @@ class MainActivity_page6 : AppCompatActivity() {
             val intent = Intent(this, MainActivity_page13::class.java)
             startActivity(intent)
         }
+
+        val searchButton = findViewById<EditText>(R.id.username)
+        searchButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page7::class.java)
+            startActivity(intent)
+        }
+
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())

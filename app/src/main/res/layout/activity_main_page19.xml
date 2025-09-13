@@ -7,4 +7,178 @@
     android:layout_height="match_parent"
     tools:context=".MainActivity_page19">
 
+
+    <ImageView
+        android:id="@+id/story_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/cover_image"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="0dp" />
+
+    <RelativeLayout
+        android:id="@+id/row1"
+        android:layout_width="0dp"
+        android:layout_height="65dp"
+        android:background="@android:color/transparent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+
+        <ImageView
+            android:id="@+id/options"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentEnd="true"
+            android:scaleType="centerCrop"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="22dp"
+            android:backgroundTint="@color/cardview_dark_background"
+            android:src="@drawable/options_page19"
+            android:background="@drawable/circle_background_grey"
+            android:clipToOutline="true"
+            />
+
+        <ImageView
+            android:id="@+id/filters"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="22dp"
+            android:layout_marginEnd="60dp"
+            android:background="@drawable/circle_background_grey"
+            android:backgroundTint="@color/cardview_dark_background"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/filters_page19" />
+
+        <ImageView
+            android:id="@+id/music"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="22dp"
+            android:layout_marginEnd="111dp"
+            android:background="@drawable/circle_background_grey"
+            android:backgroundTint="@color/cardview_dark_background"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/music_page19" />
+
+        <ImageView
+            android:id="@+id/stickers"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="22dp"
+            android:layout_marginEnd="157dp"
+            android:background="@drawable/circle_background_grey"
+            android:backgroundTint="@color/cardview_dark_background"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/stickers_page19" />
+
+        <ImageView
+            android:id="@+id/text"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="22dp"
+            android:layout_marginEnd="203dp"
+            android:background="@drawable/circle_background_grey"
+            android:backgroundTint="@color/cardview_dark_background"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/text_page19" />
+
+        <ImageView
+            android:id="@+id/partnership"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentEnd="true"
+            android:layout_marginTop="22dp"
+            android:layout_marginEnd="251dp"
+            android:background="@drawable/circle_background_grey"
+            android:backgroundTint="@color/cardview_dark_background"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/partnership_page19" />
+
+        <ImageView
+            android:id="@+id/cross"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/circle_background_grey"
+            android:backgroundTint="@color/cardview_dark_background"
+            android:clipToOutline="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/cross_page19" />
+
+
+    </RelativeLayout>
+
+
+
+    <RelativeLayout
+        android:id="@+id/row11"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="#000000"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+
+        <ImageButton
+            android:id="@+id/story1"
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="15dp"
+            android:layout_marginTop="5dp"
+            android:background="@color/black"
+            android:layout_alignParentStart="true"
+            android:clipToOutline="true"
+            android:contentDescription="add_button"
+            android:elevation="22dp"
+            android:padding="5dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/story_page19" />
+
+        <ImageButton
+            android:id="@+id/story2"
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="185dp"
+            android:layout_marginTop="5dp"
+            android:background="@color/black"
+            android:layout_alignParentStart="true"
+            android:clipToOutline="true"
+            android:contentDescription="add_button"
+            android:elevation="22dp"
+            android:padding="5dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/close_friends" />
+
+        <ImageButton
+            android:id="@+id/ic_more"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentEnd="true"
+            android:background="@color/black"
+            android:clipToOutline="true"
+            android:contentDescription="heart_button"
+            android:elevation="22dp"
+            android:padding="5dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/next_page18" />
+
+    </RelativeLayout>
+
+
 </androidx.constraintlayout.widget.ConstraintLayout>

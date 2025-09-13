@@ -35,7 +35,13 @@ class MainActivity_page5 : AppCompatActivity() {
         }
         val heartButton = findViewById<ImageButton>(R.id.heart_button)
         heartButton.setOnClickListener {
-            val intent = Intent(this, MainActivityPage112::class.java)
+            val intent = Intent(this, MainActivity_page11::class.java)
+            startActivity(intent)
+        }
+
+        val galleryButton = findViewById<ImageButton>(R.id.icon_button)
+        galleryButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page16::class.java)
             startActivity(intent)
         }
 
@@ -44,6 +50,44 @@ class MainActivity_page5 : AppCompatActivity() {
             val intent = Intent(this, MainActivity_page13::class.java)
             startActivity(intent)
         }
+
+        val messageButton = findViewById<ImageButton>(R.id.forward_icon)
+        messageButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page8::class.java)
+            startActivity(intent)
+        }
+
+        val cameraButton = findViewById<ImageButton>(R.id.camera_icon)
+        cameraButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page17::class.java)
+            startActivity(intent)
+        }
+
+
+        val storyButton = findViewById<ImageButton>(R.id.Story2)
+        storyButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page18::class.java)
+            startActivity(intent)
+        }
+
+        val storyButton2 = findViewById<ImageButton>(R.id.Story3)
+        storyButton2.setOnClickListener {
+            val intent = Intent(this, MainActivity_page18::class.java)
+            startActivity(intent)
+        }
+
+        val storyButton3 = findViewById<ImageButton>(R.id.Story4)
+        storyButton3.setOnClickListener {
+            val intent = Intent(this, MainActivity_page18::class.java)
+            startActivity(intent)
+        }
+
+        val storyButton5 = findViewById<ImageButton>(R.id.Story5)
+        storyButton5.setOnClickListener {
+            val intent = Intent(this, MainActivity_page18::class.java)
+            startActivity(intent)
+        }
+
 
 
 

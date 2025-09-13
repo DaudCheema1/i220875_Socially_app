@@ -25,9 +25,27 @@ class MainActivity_page12 : AppCompatActivity() {
             startActivity(intent)
         }
 
+        val heartButton = findViewById<ImageButton>(R.id.heart_button)
+        heartButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page11::class.java)
+            startActivity(intent)
+        }
+
+        val profileButton = findViewById<ImageButton>(R.id.profile_button)
+        profileButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page13::class.java)
+            startActivity(intent)
+        }
+
+        val galleryButton = findViewById<ImageButton>(R.id.icon_button)
+        galleryButton.setOnClickListener {
+            val intent = Intent(this, MainActivity_page16::class.java)
+            startActivity(intent)
+        }
+
         val FollowButton = findViewById<TextView>(R.id.Follow)
         FollowButton.setOnClickListener {
-            val intent = Intent(this, MainActivityPage112::class.java)  // replace TargetActivity with your actual activity class
+            val intent = Intent(this, MainActivity_page11::class.java)  // replace TargetActivity with your actual activity class
             startActivity(intent)
         }
 

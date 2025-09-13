@@ -5,7 +5,8 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity_page11">
+    tools:context=".MainActivity_page14">
+
 
 
 
@@ -23,7 +24,7 @@
         android:scaleType="centerCrop"
         android:src="@drawable/story_pic2"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintTop_toTopOf="@id/story_indicator"
         />
 
 
@@ -71,9 +72,6 @@
         app:layout_constraintTop_toTopOf="@id/Bio_text" />
 
 
-
-
-
     <ImageView
         android:id="@+id/story_image"
         android:layout_width="match_parent"
@@ -86,7 +84,21 @@
         tools:layout_editor_absoluteY="0dp" />
 
     <ImageView
-        android:id="@+id/story"
+        android:id="@+id/story_indicator"
+        android:layout_width="451dp"
+        android:layout_height="20dp"
+        android:clipToOutline="true"
+        android:contentDescription="Profile_button"
+        android:elevation="22dp"
+        android:padding="15dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/story_indictor2"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/cross"
         android:layout_width="36dp"
         android:layout_height="35dp"
         android:layout_marginTop="25dp"
@@ -94,7 +106,7 @@
         android:scaleType="centerCrop"
         android:src="@drawable/cross_button2"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="@id/story_indicator" />
 
     <RelativeLayout
         android:id="@+id/row11"
