@@ -28,11 +28,11 @@
 
         <ImageView
             android:id="@+id/arrow_icon"
-            android:layout_width="18dp"
-            android:layout_height="15dp"
+            android:layout_width="20dp"
+            android:layout_height="10dp"
             android:layout_alignParentEnd="true"
             android:layout_marginTop="30dp"
-            android:layout_marginEnd="150dp"
+            android:layout_marginEnd="145dp"
             android:background="@drawable/arrow_down">
 
         </ImageView>
@@ -212,7 +212,7 @@
     <ImageButton
         android:id="@+id/story2"
         android:layout_width="80dp"
-        android:layout_height="68dp"
+        android:layout_height="80dp"
         android:layout_marginStart="112dp"
         android:layout_marginTop="36dp"
         android:background="@drawable/circle_button"
@@ -228,7 +228,7 @@
     <ImageButton
         android:id="@+id/story1"
         android:layout_width="80dp"
-        android:layout_height="68dp"
+        android:layout_height="80dp"
         android:layout_marginStart="24dp"
         android:layout_marginTop="36dp"
         android:background="@drawable/circle_button"
@@ -244,7 +244,7 @@
     <ImageButton
         android:id="@+id/story3"
         android:layout_width="80dp"
-        android:layout_height="68dp"
+        android:layout_height="80dp"
         android:layout_marginStart="204dp"
         android:layout_marginTop="36dp"
         android:background="@drawable/circle_button"
@@ -260,7 +260,7 @@
     <ImageButton
         android:id="@+id/story4"
         android:layout_width="80dp"
-        android:layout_height="68dp"
+        android:layout_height="80dp"
         android:layout_marginStart="294dp"
         android:layout_marginTop="36dp"
         android:background="@drawable/circle_button"

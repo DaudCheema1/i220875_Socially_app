@@ -1,14 +1,15 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
+
 }
 
 android {
-    namespace = "com.firstapp.assignment"
+    namespace = "com.daudCheema.i220875"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.firstapp.assignment"
+        applicationId = "com.daudCheema.i220875"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -50,4 +51,7 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+    androidTestImplementation("androidx.test.ext:junit:1.1.5")
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
+    androidTestImplementation("androidx.test:rules:1.5.0")
 }

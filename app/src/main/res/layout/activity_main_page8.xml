@@ -501,31 +501,33 @@
         android:background="#FFFFFF"
         android:layout_marginTop="55dp">
 
-        <ImageView
-            android:id="@+id/camera_6"
-            android:layout_width="30dp"
-            android:layout_height="35dp"
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
             android:layout_centerHorizontal="true"
-            android:layout_marginTop="1dp"
-            android:layout_marginEnd="12dp"
-            android:background="@color/white"
-            android:contentDescription="camera button"
-            android:scaleType="centerInside"
-            android:src="@drawable/camera_3"
-            android:textColor="#93363B"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginTop="5dp">
 
-            />
+            <ImageView
+                android:id="@+id/camera_6"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:background="@color/white"
+                android:contentDescription="camera button"
+                android:scaleType="centerInside"
+                android:src="@drawable/filled_camera" />
 
-        <TextView
-            android:layout_width="118dp"
-            android:layout_height="38dp"
-            android:layout_marginStart="-12dp"
-            android:layout_marginLeft="-108dp"
-            android:layout_marginTop="8dp"
-            android:layout_toRightOf="@+id/camera_6"
-            android:text="Camera"
-            android:textColor="#000000"
-            android:textSize="18sp" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="35dp"
+                android:layout_marginStart="0dp"
+                android:layout_marginTop="5dp"
+                android:text="Camera"
+                android:textColor="#000000"
+                android:textSize="18sp" />
+
+        </LinearLayout>
 
     </RelativeLayout>
 

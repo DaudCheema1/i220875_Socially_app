@@ -12,6 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Assignment">
         <activity
+            android:name=".MainActivity_page22"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity_page21"
             android:exported="false" />
         <activity
@@ -69,7 +72,7 @@
             android:name=".MainActivity_page4"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
+            android:name=".MainActivity_page3"
             android:exported="false" />
         <activity
             android:name=".MainActivity_Signup"
@@ -89,7 +92,7 @@
             android:exported="false"
             android:theme="@style/Theme.Assignment" />
         <activity
-            android:name=".MainActivity_page3"
+            android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

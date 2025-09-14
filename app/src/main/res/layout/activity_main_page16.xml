@@ -73,7 +73,7 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:scaleType="centerCrop"
-        android:src="@drawable/story_pic2"
+        android:src="@drawable/landscape_pic4"
         app:layout_constraintTop_toBottomOf="@id/row2"
         app:layout_constraintBottom_toTopOf="@id/image_scroll"
         app:layout_constraintStart_toStartOf="parent"
@@ -269,7 +269,7 @@
                     android:layout_margin="2dp"
                     android:scaleType="centerCrop"
                     android:background="@color/white"
-                    android:src="@drawable/girl"/>
+                    android:src="@drawable/following_pic14"/>
 
                 <ImageView
                     android:id="@+id/Image16"
@@ -279,7 +279,7 @@
                     android:layout_margin="2dp"
                     android:scaleType="centerCrop"
                     android:background="@color/white"
-                    android:src="@drawable/girl"/>
+                    android:src="@drawable/following_pic15"/>
             </LinearLayout>
 
         </LinearLayout>
