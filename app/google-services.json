@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "8433535801",
+    "project_id": "assignmentbase-7b2ea",
+    "storage_bucket": "assignmentbase-7b2ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8433535801:android:15fa1df27bdcb0b5bf36e8",
+        "android_client_info": {
+          "package_name": "com.daudCheema.i220875"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQ9B-GSzAR8y75K7RBAQ5GsChWyFQ0enU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
